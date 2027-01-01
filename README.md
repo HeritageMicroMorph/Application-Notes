@@ -2,7 +2,7 @@ Application Notes on Cultural Heritage Micromorphology
 
 文物显微形态学应用笔记
 
-中文简介
+简介
 
 本专栏聚焦于文物显微形态学分析中的实验技术与方法实践，内容涵盖样品制备、包埋与切片、显微观察、仪器及耗材选用，以及多模态显微分析表征等方面。
 
