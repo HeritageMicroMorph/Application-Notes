@@ -1,4 +1,3 @@
-:::writing{variant="standard" id="58321"}
 # Application Notes on Cultural Heritage Micromorphology
 # 文物显微形态学应用笔记
 
@@ -32,4 +31,3 @@ By openly sharing these technical resources, this repository aims to promote the
 ---
 
 Part of **HeritageMicroMorph** — an open knowledge-sharing initiative dedicated to cultural heritage micromorphology.
-:::
